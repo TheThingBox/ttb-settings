@@ -4,7 +4,7 @@
   "homepage": "http://thethingbox.io/",
   "dependencies": {
     "mkdirp": "0.5.1",
-    "uuid": "3.3.2"
+    "uuid": "14.0.0"
   },
   "contributors": [{
     "name": "Digital Airaways"
